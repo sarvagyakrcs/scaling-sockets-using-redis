@@ -5,6 +5,7 @@
 ---
 
 ![Demo](./demo/demo-potrait.jpeg)
+![Demo2](./demo/demo-2.png)
 
 ---
 
