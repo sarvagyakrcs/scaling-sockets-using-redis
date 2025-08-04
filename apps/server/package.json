@@ -1,0 +1,17 @@
+{
+    "name": "echo-server",
+    "type": "module",
+    "private": true,
+    "scripts": {
+        "dev": "tsx watch src/index.ts",
+        "start": "node dist/index.js",
+        "build": "tsc"
+    },
+    "devDependencies": {
+        "@workspace/eslint-config": "workspace:^",
+        "@workspace/typescript-config": "workspace:*",
+        "tsx": "^4.20.3",
+        "typescript": "^5.7.3",
+        "@types/node": "^20"
+    }
+}
