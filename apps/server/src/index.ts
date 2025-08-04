@@ -1,5 +1,6 @@
 import http from "http"
 import SocketService from "./services/socket";
+import dotenv from 'dotenv';
 
 function init() {
     const socketService = new SocketService();
@@ -15,4 +16,5 @@ function init() {
     })
 };
 
+dotenv.config();
 init();
